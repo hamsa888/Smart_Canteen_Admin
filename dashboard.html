@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Canteen Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dash-body">
+
+<header class="header">
+    <h1>Smart Canteen Admin Dashboard</h1>
+    <a href="logout.html" class="logout-btn">Logout</a>
+</header>
+
+<div class="dashboard-container">
+
+    <!-- LEFT MENU -->
+    <div class="sidebar">
+        <button onclick="showSection('addItem')">Add Item</button>
+        <button onclick="showSection('editItem')">Edit Item</button>
+        <button onclick="showSection('deleteItem')">Delete Item</button>
+        <button onclick="showSection('itemList')">Items List</button>
+        <button onclick="showSection('orders')">Orders</button>
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="content">
+
+        <!-- ADD ITEM -->
+        <section id="addItem" class="section active">
+            <h2>Add Item</h2>
+            <input type="text" id="addName" placeholder="Item Name">
+            <input type="number" id="addPrice" placeholder="Price">
+            <button onclick="addItem()">Add</button>
+        </section>
+
+        <!-- EDIT ITEM -->
+        <section id="editItem" class="section">
+            <h2>Edit Item</h2>
+            <input type="number" id="editId" placeholder="Item ID">
+            <input type="text" id="editName" placeholder="New Name">
+            <input type="number" id="editPrice" placeholder="New Price">
+            <button onclick="editItem()">Save</button>
+        </section>
+
+        <!-- DELETE ITEM -->
+        <section id="deleteItem" class="section">
+            <h2>Delete Item</h2>
+            <input type="number" id="deleteId" placeholder="Item ID">
+            <button onclick="deleteItem()">Delete</button>
+        </section>
+
+        <!-- ITEMS LIST -->
+        <section id="itemList" class="section">
+            <h2>Items List</h2>
+            <table id="itemTable">
+                <tr><th>ID</th><th>Name</th><th>Price</th></tr>
+            </table>
+        </section>
+
+        <!-- ORDERS -->
+        <section id="orders" class="section">
+            <h2>Orders</h2>
+            <p>No orders yet (Static demo).</p>
+        </section>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

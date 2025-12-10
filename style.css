@@ -1,0 +1,109 @@
+/* ORANGE THEME */
+:root {
+    --primary: #ff8c42;
+    --dark: #333;
+    --light: #fff;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+/* LOGIN PAGE */
+.login-body {
+    background: linear-gradient(#ff8c42, #ff6600);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    text-align: center;
+    color: white;
+}
+
+.login-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.login-box button {
+    width: 95%;
+    padding: 10px;
+    background: var(--primary);
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* DASHBOARD */
+.dash-body {
+    background: #f8f8f8;
+}
+
+.header {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logout-btn {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.dashboard-container {
+    display: flex;
+    height: 90vh;
+}
+
+.sidebar {
+    width: 20%;
+    background: #ffe8d6;
+    padding: 20px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    background: var(--primary);
+    border: none;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.content {
+    width: 80%;
+    padding: 20px;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
